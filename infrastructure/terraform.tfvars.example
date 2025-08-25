@@ -1,0 +1,26 @@
+# Copy this file to terraform.tfvars and customize the values
+# aws_region = "us-east-1"
+# project_name = "aws-builder-challenge-2"
+# environment = "dev"
+
+# VPC Configuration
+# vpc_cidr = "10.0.0.0/16"
+# public_subnet_cidrs = ["10.0.1.0/24", "10.0.2.0/24"]
+# private_subnet_cidrs = ["10.0.10.0/24", "10.0.20.0/24"]
+
+# ECS Configuration
+# container_port = 3000
+# app_count = 2
+# cpu = 256
+# memory = 512
+# docker_image = "portfolio-app:latest"
+
+# Load Balancer Configuration
+# health_check_path = "/"
+# enable_https = false
+# domain_name = ""
+# certificate_arn = ""
+
+# Logging Configuration
+# enable_logging = true
+# log_retention_days = 7
